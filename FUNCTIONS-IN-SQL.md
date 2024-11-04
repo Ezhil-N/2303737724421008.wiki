@@ -15,7 +15,6 @@ SELECT * FROM employee;
 <img width="423" alt="8" src="https://github.com/user-attachments/assets/42f21d8a-7ef0-4291-929d-20d5c2551d4a">
 
 1. Aggregate Functions
-These functions perform calculations on multiple values and return a single value. Common aggregate functions include:
 
 COUNT: Returns the number of rows.
 SUM: Returns the sum of a numeric column.
@@ -43,13 +42,7 @@ FROM employee;
 
 3. Mathematical Functions
 
-ROUND: Rounds a number to a specified number of decimal places.
-FLOOR: Returns the largest integer value that is less than or equal to a number.
-CEIL: Returns the smallest integer value that is greater than or equal to a number.
-Example:
 
-sql
-Copy code
 SELECT employee_name, ROUND(salary * 1.1, 2) AS updated_salary
 FROM employee;
 <img width="204" alt="11" src="https://github.com/user-attachments/assets/d5bee205-e616-479f-966d-55bd99c7920c">
